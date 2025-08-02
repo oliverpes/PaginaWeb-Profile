@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Oliver Perez</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f5f5f5;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background: #00aaff;
+      color: white;
+      text-align: center;
+      padding: 20px 0;
+    }
+    header h1 {
+      margin: 10px 0;
+    }
+    header a {
+      color: white;
+      margin: 0 5px;
+      text-decoration: none;
+    }
+    section {
+      background: white;
+      padding: 20px;
+      margin: 20px auto;
+      width: 80%;
+      max-width: 900px;
+      border-radius: 8px;
+    }
+    .table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: center;
+    }
+    .table td, .table th {
+      border: 1px solid #999;
+      padding: 10px;
+    }
+    form input, form textarea {
+      width: 100%;
+      padding: 10px;
+      margin: 5px 0;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+    }
+    form button {
+      width: 100%;
+      padding: 10px;
+      background: #00b0aa;
+      color: white;
+      font-weight: bold;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+    .redes {
+      text-align: center;
+      padding: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <img src="https://cdn-icons-png.flaticon.com/512/64/64572.png" width="80" alt="avatar">
+    <h1>Oliver Perez</h1>
+    <div>
+      <a href="#">Inicio</a> | <a href="#">Php</a> | <a href="#">.Net</a> | <a href="#">Java</a>
+    </div>
+  </header>
+
+  <section>
+    <h3>Lenguajes de Programación</h3>
+    <ol>
+      <li>Páginas Web
+        <ul>
+          <li>🧑‍💻 Jsp</li>
+          <li>🧑‍💻 Aspx</li>
+          <li>🧑‍💻 Php</li>
+        </ul>
+      </li>
+      <li>Aplicaciones
+        <ul>
+          <li>☕ Java</li>
+          <li>🖥️ Visual Basic</li>
+          <li>💻 C#</li>
+        </ul>
+      </li>
+    </ol>
+  </section>
+
+  <section>
+    <table class="table">
+      <thead>
+        <tr>
+          <th colspan="2">Programación Web</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>Asp</td><td>Jsp</td></tr>
+        <tr><td>Php</td><td>Ruby</td></tr>
+        <tr><td>Python</td><td>Go</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section>
+    <form id="formulario">
+      <input type="text" id="nombres" placeholder="Ingrese Nombres" required>
+      <input type="text" id="apellidos" placeholder="Ingrese Apellidos" required>
+      <input type="tel" id="telefono" placeholder="Ingrese Número Telefónico" required>
+      <input type="email" id="correo" placeholder="Ingrese Correo Electrónico" required>
+      <input type="date" id="fecha" required>
+      <textarea id="mensaje" placeholder="Ingrese el Mensaje" rows="4" required></textarea>
+      <button type="button" onclick="mostrarDatos()">Enviar</button>
+    </form>
+  </section>
+
+  <div class="redes">
+    <h3>Redes Sociales</h3>
+  </div>
+
+  <script>
+    function mostrarDatos() {
+      const nombres = document.getElementById('nombres').value;
+      const apellidos = document.getElementById('apellidos').value;
+      const telefono = document.getElementById('telefono').value;
+      const correo = document.getElementById('correo').value;
+      const fecha = document.getElementById('fecha').value;
+      const mensaje = document.getElementById('mensaje').value;
+
+      alert(
+        `Nombres: ${nombres}\n` +
+        `Apellidos: ${apellidos}\n` +
+        `Teléfono: ${telefono}\n` +
+        `Correo: ${correo}\n` +
+        `Fecha Nacimiento: ${fecha}\n` +
+        `Mensaje: ${mensaje}`
+      );
+    }
+  </script>
+
+</body>
+</html>

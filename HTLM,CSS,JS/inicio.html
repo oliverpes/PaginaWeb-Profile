@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title></title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link href="css/style.css" rel="stylesheet">
+    </head>
+    <body>
+        <script>
+            for (i=1;i<5;i++){
+                if (i>=5){
+                    document.write("FIN");
+                    document.write("<br/>");
+                }else{
+                    document.write("hola mundo");
+                    document.write("<br/>");
+                }
+            }
+        </script>
+        <form>
+                <input type="text" name="txt_nombres" value="">
+                <input type="text" name="txt_apellido" value="">
+                <input type="submit" value="Aceptar" id="btn_1" onclick="mensaje()">
+                <input type="submit" value="Aceptar 2" id="btn_2">
+                <button id="btn_3">Aceptar 3</button>
+        </form>
+        <script>
+            function mensaje(){
+                alert("hola mundo");
+            }
+            var btn = document.getElementById("btn_2");
+            btn.onclick = function name(params){
+                alert("hola mundo 2");
+            }
+            //button 3 la etiqueta es diferente
+            var btn3 = document.getElementById("btn_3");
+            btn3.addEventListener("click", mifuncion);
+            function mifuncion(params){
+                alert("hola mundo 3");
+            }
+        </script>
+    </body>
+</html>
